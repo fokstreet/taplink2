@@ -74,3 +74,30 @@ body {
     color: #6a6a6a;
     margin-top: 4px;
 }
+
+.card {
+    background: #ffffff;
+    box-shadow: 0px 4px 30px rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+    margin-top: 12px;
+    margin-bottom: 12px;
+    padding: 20px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    max-width: 260px;
+    margin: auto;
+    gap: 10px;
+}
+
+.button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
+    flex-shrink: 1;
+    width: 100%;
+    border-radius: 5px;
+}
